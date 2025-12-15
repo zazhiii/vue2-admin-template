@@ -1,0 +1,8 @@
+$menuBgColor: tomato;
+
+$sideBarWidth: 200px;
+
+:export {
+    menuBgColor: $menuBgColor;
+    sideBarWidth: $sideBarWidth;
+}
